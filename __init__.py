@@ -1,6 +1,6 @@
 bl_info = {
     "name": "The Simpsons Game (2007) - XEN Import/Export",
-    "author": "Mods the go animator",
+    "author": "Mods Beats",
     "version": (1, 1, 0),
     "blender": (4, 0, 0),
     "location": "File > Import-Export",
